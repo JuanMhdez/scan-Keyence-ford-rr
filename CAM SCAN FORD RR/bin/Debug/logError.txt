@@ -1,0 +1,2 @@
+22/10/2025 12:05:22 p. m.,Error al obtener la configuración:La cadena de entrada no tiene el formato correcto.
+10/22/2025 12:26:35 PM,Error al obtener la configuración:Input string was not in a correct format.

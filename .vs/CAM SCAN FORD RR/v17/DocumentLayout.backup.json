@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\cam scan ford rr\\forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|solutionrelative:cam scan ford rr\\forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\cam scan ford rr\\class\\cvx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|solutionrelative:cam scan ford rr\\class\\cvx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CAM SCAN FORD RR||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|g:\\programs\\labview\\mes (runcard)\\a. production apps\\backend pcbs\\l43c\\cam scan ford rr\\codigo\\cam scan ford rr\\cam scan ford rr\\config.ini||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|solutionrelative:cam scan ford rr\\config.ini||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\cam scan ford rr\\forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|solutionrelative:cam scan ford rr\\forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA99F23-C560-4CAF-8D00-A7C9767EAB01}|CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj|g:\\programs\\labview\\mes (runcard)\\a. production apps\\backend pcbs\\l43c\\cam scan ford rr\\codigo\\cam scan ford rr\\cam scan ford rr\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|cc4014f5-b18d-439c-9352-f99d984cca85"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CVX.cs",
+              "DocumentMoniker": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\Class\\CVX.cs",
+              "RelativeDocumentMoniker": "CAM SCAN FORD RR\\Class\\CVX.cs",
+              "ToolTip": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\Class\\CVX.cs",
+              "RelativeToolTip": "CAM SCAN FORD RR\\Class\\CVX.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAowHwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:50:31.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CAM SCAN FORD RR",
+              "DocumentMoniker": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj",
+              "RelativeDocumentMoniker": "CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj",
+              "ToolTip": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj",
+              "RelativeToolTip": "CAM SCAN FORD RR\\CAM SCAN FORD RR.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-22T20:54:19.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "config.ini",
+              "DocumentMoniker": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\config.ini",
+              "RelativeDocumentMoniker": "CAM SCAN FORD RR\\config.ini",
+              "ToolTip": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\config.ini",
+              "RelativeToolTip": "CAM SCAN FORD RR\\config.ini",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002768|",
+              "WhenOpened": "2025-10-22T17:51:58.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cs",
+              "DocumentMoniker": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\Forms\\Main.cs",
+              "RelativeDocumentMoniker": "CAM SCAN FORD RR\\Forms\\Main.cs",
+              "ToolTip": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\Forms\\Main.cs",
+              "RelativeToolTip": "CAM SCAN FORD RR\\Forms\\Main.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAADgv64AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:00:54.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.cs [Dise\u00F1o]",
+              "DocumentMoniker": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\Forms\\Main.cs",
+              "RelativeDocumentMoniker": "CAM SCAN FORD RR\\Forms\\Main.cs",
+              "ToolTip": "G:\\programs\\LABVIEW\\MES (RUNCARD)\\A. Production Apps\\BACKEND PCBs\\L43C\\CAM SCAN FORD RR\\codigo\\CAM SCAN FORD RR\\CAM SCAN FORD RR\\Forms\\Main.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CAM SCAN FORD RR\\Forms\\Main.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:58:57.598Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
